@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Favicon -->
+  <link rel="icon" type="image" href="./img/icon.png">
+
+  <title>Audio Player</title>
+
+  <!-- Google font -->
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+  <div class="container">
+
+    <div class="top-bar">
+      <i class="material-symbols-outlined" style="cursor: pointer;">
+        favorite
+      </i>
+      <span>Now Playing</span>
+      <i class="material-symbols-outlined" style="cursor: pointer;">add</i>
+    </div>
+
+    <div class="img-area">
+      <img src="" alt="">
+    </div>
+
+    <!-- song details -->
+    <div class="song-detail">
+      <p class="song-name">x</p>
+      <p class="song-artist">y</p>
+    </div>
+
+    <div class="progress-area">
+      <div class="progress-bar">
+        <audio id="main-audio" src=""></audio>
+      </div>
+      <div class="song-timer">
+        <span class="current-time">00:00</span>
+        <span class="max-time">00:00</span>
+      </div>
+    </div>
+
+    <!-- control area -->
+    <div class="controls">
+      <i id="repeat-plis" class="material-symbols-outlined" title="Playlist looped" style="cursor: pointer;">repeat</i>
+      <i id="prev" class="material-symbols-outlined prev" style="cursor: pointer;">skip_previous</i>
+      <!-- play button -->
+      <div class="paly-pause">
+        <i class="material-symbols-outlined">play_arrow</i>
+        <!-- <i class="material-symbols-outlined">pause</i> -->
+      </div>
+
+      <i id="next" class="material-symbols-outlined next" style="cursor: pointer;">skip_next</i>
+      <i id="more-music" class="material-symbols-outlined" style="cursor: pointer;">queue_music</i>
+    </div>
+
+    <!-- music list -->
+    <div class="music-list">
+      <div class="row">
+        <i class="material-symbols-outlined">queue_music</i>
+        <span>Music list</span>
+      </div>
+      <i id="close" class="material-symbols-outlined">close</i>
+    </div>
+
+  </div>
+
+
+
+  <script src="js/musicList.js"></script>
+  <script src="js/app.js"></script>
+</body>
+
+
+
+
+</html>
